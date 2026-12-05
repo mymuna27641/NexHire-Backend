@@ -16,7 +16,7 @@ set -euo pipefail
 DOMAIN="${1:?প্রথম argument-এ domain দিন, যেমন talentiq-api.duckdns.org}"
 BACKUP="${2:-}"
 
-REPO_URL="https://github.com/afrin0416/TalentIQ_Hub.git"
+REPO_URL="https://github.com/mymuna27641/NexHire-Backend.git"
 APP_USER=talentiq
 APP_ROOT=/srv/talentiq
 BACKEND=$APP_ROOT/TalentIQ_Hub/backend
