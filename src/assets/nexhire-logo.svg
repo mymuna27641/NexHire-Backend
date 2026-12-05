@@ -1,0 +1,18 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <text
+    x="32"
+    y="43"
+    text-anchor="middle"
+    font-family="Inter, Segoe UI, Arial, sans-serif"
+    font-size="34"
+    font-weight="600"
+    letter-spacing="-3"
+    fill="url(#markGradient)"
+  >NH</text>
+  <defs>
+    <linearGradient id="markGradient" x1="13" y1="14" x2="58" y2="53" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8AACEF"/>
+      <stop offset="1" stop-color="#557EE8"/>
+    </linearGradient>
+  </defs>
+</svg>

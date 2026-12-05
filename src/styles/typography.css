@@ -1,0 +1,282 @@
+:root {
+  --font-sans: "CiscoSans", "Cisco Sans", Aptos, "Segoe UI Variable Text", "Segoe UI Variable", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "CiscoSans", "Cisco Sans", "Segoe UI Light", "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Cascadia Code", "Fira Code", Consolas, "Liberation Mono", monospace;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-strong: 600;
+  --weight-display: 300;
+}
+
+html,
+body {
+  font-family: var(--font-sans);
+  font-weight: var(--weight-regular);
+  line-height: 1.52;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body,
+button,
+input,
+textarea,
+select,
+.auth-shell,
+.applicant-layout,
+.applicant-page,
+.jobs-page,
+.analysis-page,
+.recruiter-panel,
+.main-content,
+.sidebar,
+.test-system-container,
+.test-system-root-layout-canvas {
+  font-family: var(--font-sans) !important;
+  font-weight: var(--weight-regular);
+  letter-spacing: 0 !important;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+body :where(:not(i):not(.fa):not(.fas):not(.far):not(.fab):not([class^='fa-']):not([class*=' fa-'])) {
+  letter-spacing: 0 !important;
+}
+
+body :where(
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  strong,
+  b,
+  .brand-title,
+  .welcome-msg h1,
+  .page-title-group h2,
+  .card-header h3,
+  .card-title-icon,
+  .sub-heading,
+  .widget-heading-row h4,
+  .widget-data-content h2,
+  .stat-card h2,
+  .stat-card h3,
+  .job-title,
+  .profile-name-row h2,
+  .content-card h3,
+  .timeline-title,
+  .rank-name,
+  .user-name,
+  .toggle-text h4,
+  .modal-header h2,
+  .empty-state h2,
+  .empty-state h3,
+  .info-card h3,
+  .tip-card h4,
+  .suggestion-head h4,
+  .report-file h3,
+  .dropzone h3,
+  .test-system-view-main-header h1,
+  .exam-identity-info h3,
+  .job-iq-hero-main h2,
+  .score-narrative-identity-content h2,
+  .question-text-statement-block p,
+  .modal-content-alert-box h3,
+  .recruiter-panel .section-title,
+  .recruiter-panel .page-title,
+  .recruiter-panel .card-title
+) {
+  font-family: var(--font-display) !important;
+  font-weight: var(--weight-display) !important;
+  letter-spacing: 0 !important;
+}
+
+body :where(
+  h4,
+  h5,
+  h6,
+  strong,
+  b,
+  label,
+  .sub-heading,
+  .card-title,
+  .card-title-icon,
+  .widget-heading-row h4,
+  .timeline-title,
+  .rank-name,
+  .user-name,
+  .recruiter-panel .section-title,
+  .recruiter-panel .card-title,
+  .review-label,
+  .input-label
+) {
+  font-family: var(--font-sans) !important;
+  font-weight: var(--weight-medium) !important;
+  letter-spacing: 0 !important;
+}
+
+body :where(
+  .btn,
+  .theme-reset-button,
+  .selector-item,
+  .input-label,
+  label,
+  .skill-tag-sm,
+  .job-tag,
+  .profile-badge,
+  .format-chip,
+  .rank-score,
+  .assessment-score-pill,
+  .top-pick-badge,
+  .score-band,
+  .ats-tag,
+  .priority-tag,
+  .ai-badge,
+  .kw-chip,
+  .meta-tag,
+  .overview-row strong,
+  .apply-flow-step strong,
+  .job-iq-meta-grid strong,
+  .option-row-selection-btn,
+  .matrix-node-btn,
+  .exam-timer-pill,
+  .recruiter-panel .pill,
+  .recruiter-panel .badge,
+  .recruiter-panel .chip,
+  .recruiter-panel button
+) {
+  font-weight: var(--weight-medium) !important;
+}
+
+body :where(
+  .score-text,
+  .score-ring-value,
+  .mini-score-value,
+  .radial-score-gauge-inner-data h1,
+  .radial-inner-data,
+  .match-ring span,
+  .scan-percent,
+  .file-ext,
+  .cat-bar-score,
+  .stat-metric-mini-card h2
+) {
+  font-weight: var(--weight-medium) !important;
+}
+
+body :where(
+  .applicant-page h1,
+  .applicant-page h2,
+  .applicant-page h3,
+  .jobs-page h1,
+  .jobs-page h2,
+  .jobs-page h3,
+  .analysis-page h1,
+  .analysis-page h2,
+  .analysis-page h3,
+  .recruiter-panel h1,
+  .recruiter-panel h2,
+  .recruiter-panel h3,
+  .recruiter-panel .panel-head h4
+) {
+  font-family: var(--font-display) !important;
+  font-weight: var(--weight-regular) !important;
+}
+
+body :where(
+  .recruiter-panel .review-label,
+  .recruiter-panel .review-val,
+  .recruiter-panel .applicant-detail-metric span,
+  .recruiter-panel .applicant-detail-metric small,
+  .recruiter-panel .applicant-skill-tags span,
+  .recruiter-panel .applicant-analysis-skills span,
+  .recruiter-panel .applicant-message-box span,
+  .recruiter-panel .compatibility-bar-label,
+  .recruiter-panel .applicant-cv-toolbar span,
+  .applicant-page .review-label,
+  .applicant-page .review-val,
+  .applicant-page .profile-badge,
+  .applicant-page .skill-tag,
+  .applicant-page .skill-tag-sm,
+  .jobs-page .review-label,
+  .jobs-page .review-val,
+  .jobs-page .job-tag,
+  .jobs-page .skill-tags span,
+  .jobs-page .profile-badge,
+  .jobs-page .skill-tag-sm,
+  .analysis-page .format-chip,
+  .analysis-page .kw-chip,
+  .analysis-page .score-band,
+  .analysis-page .ats-tag
+) {
+  font-family: var(--font-sans) !important;
+  font-weight: var(--weight-regular) !important;
+}
+
+body :where(
+  .recruiter-panel .review-val strong,
+  .recruiter-panel .applicant-detail-metric strong,
+  .recruiter-panel .compatibility-bar-row strong,
+  .applicant-page .review-val strong,
+  .jobs-page .review-val strong
+) {
+  font-weight: var(--weight-medium) !important;
+}
+
+body :where(
+  .recruiter-panel .stat-grid .card.panel > div:nth-child(2),
+  .recruiter-panel .podium-grid .card.panel > strong,
+  .recruiter-panel .modal-head h3
+) {
+  font-family: var(--font-display) !important;
+  font-weight: var(--weight-regular) !important;
+}
+
+body :where(
+  .recruiter-panel thead th,
+  .recruiter-panel .sort-head,
+  .recruiter-panel .person .pn strong,
+  .recruiter-panel .person .pn span,
+  .recruiter-panel .person .pa,
+  .recruiter-panel .rank,
+  .recruiter-panel .score-num,
+  .recruiter-panel .pill,
+  .recruiter-panel .select,
+  .recruiter-panel .select select,
+  .recruiter-panel .tab,
+  .recruiter-panel .review-btn,
+  .recruiter-panel .toast-banner,
+  .recruiter-panel .stat-grid .card.panel .muted,
+  .recruiter-panel .podium-grid .card.panel .muted,
+  .recruiter-panel .modal-head p,
+  .recruiter-panel .modal-foot .btn
+) {
+  font-family: var(--font-sans) !important;
+  font-weight: var(--weight-regular) !important;
+}
+
+body :where(
+  .recruiter-panel td > strong,
+  .recruiter-panel .score-metrics strong,
+  .recruiter-panel .podium-grid [style*='font-weight'],
+  .recruiter-panel .stat-grid [style*='font-weight']
+) {
+  font-weight: var(--weight-medium) !important;
+}
+
+pre,
+code,
+.code-window,
+.code-line,
+.ide-code-editor,
+.ide-editor-shell,
+.example-data-box-node {
+  font-family: var(--font-mono) !important;
+  letter-spacing: 0 !important;
+}
